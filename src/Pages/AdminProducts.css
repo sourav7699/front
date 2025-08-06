@@ -1,0 +1,21 @@
+h1{
+      text-align: center;
+}
+.tab{
+    border: 2px solid black;
+    text-align: center;
+    width: 100%;
+    position: sticky;
+  top: 0;
+  background-color: #007bff;
+  color: white;
+  z-index: 2;
+}
+@media (max-width:610px){
+    .tab{
+    border: 2px solid black;
+    text-align: center;
+    width: 100%;
+    flex-direction: column;
+}
+}
